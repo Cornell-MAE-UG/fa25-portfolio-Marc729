@@ -41,7 +41,7 @@
   </header>
   
   
-  <main class="container">
+  <main class="container{% if page.collection == 'projects' %} project-page{% endif %}">
     {{ content }}
   </main>
 

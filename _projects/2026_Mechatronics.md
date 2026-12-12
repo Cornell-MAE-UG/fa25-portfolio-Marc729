@@ -83,16 +83,7 @@ The bill of materials for the final design is shown below:
 
 # Design Report
 <hr class="section-divider">
-<p>
-  <a href="{{ '/assets/Mech_report.pdf' | relative_url }}" target="_blank">
-    View Full PDF 
-  </a>
-</p>
-
-<iframe src="{{ '/assets/Mech_report.pdf' | relative_url }}" 
-        width="100%" 
-        height="800px">
-</iframe>
+{% include pdf-viewer.html file="/assets/Mech_report.pdf" title="Robot Design Report" %}
 
 
 

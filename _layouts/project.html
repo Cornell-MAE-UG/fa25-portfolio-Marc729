@@ -8,13 +8,16 @@ layout: default
   <img src="{{ page.image | relative_url }}" alt="{{ page.title }}">
 {% endif %}
 
+<div class="project-content">
 {{ content }}
+</div>
 
 {% if page.show_technologies != false %}
 <p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>
 {% endif %}
 
-<a href={{ "/projects/" | relative_url }} class="back-arrow">
+<a href="{{ "/projects/" | relative_url }}" class="back-arrow">
     <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
 </a>
 
+<script src="{{ "/assets/js/project-viewers.js" | relative_url }}" defer></script>

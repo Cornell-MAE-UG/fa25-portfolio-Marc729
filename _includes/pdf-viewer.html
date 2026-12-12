@@ -1,0 +1,12 @@
+<section class="pdf-viewer" aria-label="{{ include.title | escape }}">
+  <div class="viewer-toolbar">
+    <span class="viewer-title">{{ include.title | escape }}</span>
+    <div class="viewer-actions">
+      <a href="{{ include.file | relative_url }}" target="_blank" rel="noopener">Open PDF</a>
+      <a href="{{ include.file | relative_url }}" download>Download</a>
+      <button type="button" data-pdf-expand aria-expanded="false" hidden>Expand</button>
+    </div>
+  </div>
+  <iframe src="{{ include.file | relative_url }}#view=FitH" title="{{ include.title | escape }}" loading="lazy"></iframe>
+  <p class="viewer-fallback">If the preview does not load, <a href="{{ include.file | relative_url }}" target="_blank" rel="noopener">open the PDF in a new tab</a>.</p>
+</section>

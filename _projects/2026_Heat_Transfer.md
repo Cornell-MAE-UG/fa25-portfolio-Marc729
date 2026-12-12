@@ -13,29 +13,11 @@ The homework assignment from MAE 3240 that I found the most valuable was probelm
 
 # Problem Set 3 
 <hr class="section-divider">
-<p>
-  <a href="{{ '/assets/Problem_set_3.pdf' | relative_url }}" target="_blank">
-    View Full PDF 
-  </a>
-</p>
-
-<iframe src="{{ '/assets/Problem_set_3.pdf' | relative_url }}" 
-        width="100%" 
-        height="800px">
-</iframe>
+{% include pdf-viewer.html file="/assets/Problem_set_3.pdf" title="Problem Set 3" %}
 
 # Problem Set 3 Work 
 <hr class="section-divider">
-<p>
-  <a href="{{ '/assets/Heat_work.pdf' | relative_url }}" target="_blank">
-    View Full PDF 
-  </a>
-</p>
-
-<iframe src="{{ '/assets/Heat_work.pdf' | relative_url }}" 
-        width="100%" 
-        height="800px">
-</iframe>
+{% include pdf-viewer.html file="/assets/Heat_work.pdf" title="Problem Set 3 Work" %}
 
 
 # Question 1 

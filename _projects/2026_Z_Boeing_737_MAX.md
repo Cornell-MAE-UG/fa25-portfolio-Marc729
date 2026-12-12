@@ -8,13 +8,6 @@ show_header_image: false
 ---
 
 <style>
-/* This style block is included only on the Boeing project page. */
-main.container {
-  width: calc(100% - clamp(2rem, 8vw, 8rem));
-  max-width: 1100px;
-  padding-inline: 0;
-}
-
 .boeing-essay {
   font-size: 1.0625rem;
   line-height: 1.8;
@@ -47,11 +40,11 @@ main.container {
 
 ## Background
 
-The Boeing 737 MAX is the fourth generation of the Boeing 737 aircraft family. During the development of the 737 MAX, a strong emphasis was placed on designing systems to share common characteristics with the previous generation of the 737. This was done mainly to minimize the additional cost associated with pilot training for new systems. As part of the redesign, larger engines were used, which altered the aircraft’s aerodynamics and resulted in a tendency to pitch upwards under certain flight conditions. To resolve this issue, Boeing developed the Maneuvering Characteristics Augmentation System (MCAS), which would automatically pitch the nose downward if the angle of attack (AOA) was too high. However, this system had a major design flaw in which it relied on data from a single AOA sensor, making it susceptible to faulty sensor readings.
+The Boeing 737 MAX is the fourth generation of the Boeing 737 aircraft family. During the development of the 737 MAX, a strong emphasis was placed on designing systems to share common characteristics with the previous generation of the 737. This was done mainly to minimize the additional cost associated with pilot training for new systems. As part of the redesign, larger engines were used, which altered the aircraft’s aerodynamics and resulted in a tendency to pitch upwards under certain flight conditions. To resolve this issue, Boeing developed the Maneuvering Characteristics Augmentation System (MCAS), which would automatically pitch the nose downward if the angle of attack (AOA) was too high. However, this system had a major design flaw in which it relied on data from a single AOA sensor, making it susceptible to faulty sensor readings. [1, pp. 5–9]
 
-During certification, the FAA delegated certain responsibilities to Boeing through delegators. In an effort to bypass additional pilot training, Boeing presented MCAS as a modification of an existing system and downplayed the role it played in controlling the plane. Testing of this system in simulations showed several issues with the MCAS system, particularly involving unintended activation. Per Boeing’s safety assessments, they assumed that pilots would be able to recognize unintended activation and adequately respond.
+During certification, the FAA delegated certain responsibilities to Boeing through delegators. In an effort to bypass additional pilot training, Boeing presented MCAS as a modification of an existing system and downplayed the role it played in controlling the plane. Testing of this system in simulations showed several issues with the MCAS system, particularly involving unintended activation. Per Boeing’s safety assessments, they assumed that pilots would be able to recognize unintended activation and adequately respond. [1, pp. 3, 12–23]
 
-On October 29, 2018, Lion Air Flight 610 crashed, which resulted in 189 fatalities. On March 10, 2019, Ethiopian Airlines Flight 302 crashed, which resulted in an additional 157 fatalities. Both of these accidents revolved around faulty AOA sensor readings, which led to unintended activation of the MCAS system.
+On October 29, 2018, Lion Air Flight 610 crashed, which resulted in 189 fatalities. On March 10, 2019, Ethiopian Airlines Flight 302 crashed, which resulted in an additional 157 fatalities. Both of these accidents revolved around faulty AOA sensor readings, which led to unintended activation of the MCAS system. [1, pp. 6–9]
 
 On the surface, these tragic incidents can be seen as a result of technical malfunctions. However, these crashes are the direct result of broader ethical issues which surround the development and certification of the Boeing 737 MAX.
 
@@ -73,11 +66,11 @@ Before conducting an ethical analysis, several value laden terms must be defined
 
 ## Ethical Analysis
 
-The first ethical issue pertains to the conflicting responsibilities of Boeing delegators. ASME Canon 4 states that engineers should act as faithful agents of their employers while avoiding conflicts of interest. However, Canon 1 emphasizes that public safety, health, and welfare of the public must take precedence. Based on this, Boeing’s delegators should have prioritized public safety over the commercial interests of Boeing by communicating any major safety concerns to the FAA before issuing any certifications.
+The first ethical issue pertains to the conflicting responsibilities of Boeing delegators. ASME Canon 4 states that engineers should act as faithful agents of their employers while avoiding conflicts of interest. However, Canon 1 emphasizes that public safety, health, and welfare of the public must take precedence. Based on this, Boeing’s delegators should have prioritized public safety over the commercial interests of Boeing by communicating any major safety concerns to the FAA before issuing any certifications. [2, p. 1, Canons 1 and 4]
 
-The second ethical issue pertains to engineering decision making under commercial pressure. Looking again at Canon 4, engineers are expected to act as faithful agents to their employers. At the same time, Canon 2 emphasizes the importance of engineers performing services only in the areas of their competence and building their reputation on the merit of their service. Following the Canons, even when faced with strict deadlines and economic constraints, the Boeing engineers should have prioritized the quality and safety of their designs over meeting commercial objectives. Applying this to MCAS, a greater emphasis should have been placed on sensor redundancy and testing, including thoroughly addressing testing results. This also directly aligns with Canon 1’s emphasis of public safety.
+The second ethical issue pertains to engineering decision making under commercial pressure. Looking again at Canon 4, engineers are expected to act as faithful agents to their employers. At the same time, Canon 2 emphasizes the importance of engineers performing services only in the areas of their competence and building their reputation on the merit of their service. Following the Canons, even when faced with strict deadlines and economic constraints, the Boeing engineers should have prioritized the quality and safety of their designs over meeting commercial objectives. Applying this to MCAS, a greater emphasis should have been placed on sensor redundancy and testing, including thoroughly addressing testing results. This also directly aligns with Canon 1’s emphasis of public safety. [2, p. 1, Canons 1, 2 and 4]
 
-The third ethical issue pertains to transparency, specifically on the balance between reducing pilot training costs with safety. While minimizing training economically benefits Boeing, airlines, and potentially consumers, these benefits should not take precedence over safety. This is directly outlined in ASME Fundamental Principle II, which states that engineers should uphold the integrity of the engineering profession by being honest and impartial and serving with fidelity to their clients and the public. Boeing should have therefore been transparent about the piloting changes induced by MCAS and have required additional pilot training regardless of the associated cost.
+The third ethical issue pertains to transparency, specifically on the balance between reducing pilot training costs with safety. While minimizing training economically benefits Boeing, airlines, and potentially consumers, these benefits should not take precedence over safety. This is directly outlined in ASME Fundamental Principle II, which states that engineers should uphold the integrity of the engineering profession by being honest and impartial and serving with fidelity to their clients and the public. Boeing should have therefore been transparent about the piloting changes induced by MCAS and have required additional pilot training regardless of the associated cost. [2, p. 1, Canon 1 and Fundamental Principle II]
 
 ## Constraints and Solutions
 
@@ -94,5 +87,11 @@ At the systemic level (i.e., FAA), the FAA should seek to strengthen its indepen
 ## Conclusion
 
 Going through the holistic analysis, it can be seen that the Boeing 737 MAX accidents were not the results of purely technical failure, but also of broader ethical issues surrounding the development and certification of the 737 MAX. While certain constraints may have influenced decisions relating to these ethical issues, they do not take priority over the obligation of prioritizing public safety. By implementing changes at the individual, organization, and systemic levels, similar incidents can be prevented. Overall, it can be seen that compliance with regulations and administrative guidelines is not sufficient to address the ethical responsibilities associated with engineering challenges. Instead, ethical concerns must be analyzed with public safety and welfare being the primary consideration when addressing such challenges.
+
+## References
+
+[1] U.S. Department of Transportation, Office of Inspector General, 2020, *Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft and Actions Taken After the October 2018 Lion Air Accident*, Report No. AV2020037, June 29, 2020.
+
+[2] American Society of Mechanical Engineers (ASME), 2021, *Code of Ethics of Engineers*, Society Policy P-15.7.
 
 </article>
