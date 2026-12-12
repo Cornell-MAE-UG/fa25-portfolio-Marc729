@@ -2,8 +2,8 @@
 layout: project
 title: "Boeing 737 MAX: Holistic Analysis"
 description: Engineering ethics essay analyzing the Boeing 737 MAX from a holistic engineering perspective.
-technologies: [Engineering Ethics, Holistic Engineering]
-image: /assets/images/boeing_737_max_placeholder.svg
+show_technologies: false
+image: /assets/images/Boeing_737.jpg
 show_header_image: false
 ---
 
