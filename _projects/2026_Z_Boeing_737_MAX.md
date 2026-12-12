@@ -8,6 +8,13 @@ show_header_image: false
 ---
 
 <style>
+/* This style block is included only on the Boeing project page. */
+main.container {
+  width: calc(100% - clamp(2rem, 8vw, 8rem));
+  max-width: 1100px;
+  padding-inline: 0;
+}
+
 .boeing-essay {
   font-size: 1.0625rem;
   line-height: 1.8;
