@@ -1,0 +1,97 @@
+// Styles are scoped to the wind turbine project.
+.wind-turbine-project {
+  h2 {
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+    line-height: 1.4;
+    margin: 3rem 0 0.75rem;
+  }
+
+  h3 {
+    font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+    line-height: 1.5;
+    margin: 2rem 0 0.75rem;
+  }
+
+  h4 { margin: 1.5rem 0 0.75rem; }
+  p { margin-bottom: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+
+  .blade-derivation {
+    min-width: 0;
+    margin: 1.5rem 0 2rem;
+    border: 1px solid rgba($text-color, 0.25);
+    border-radius: 0.75rem;
+    background: rgba($text-color, 0.04);
+    padding: 0 1.25rem;
+
+    summary {
+      padding: 1rem 0;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    &[open] { padding-bottom: 0.75rem; }
+    &[open] summary {
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid rgba($text-color, 0.2);
+    }
+  }
+
+  summary:focus-visible,
+  .blade-plot-scroll:focus-visible,
+  .blade-figure a:focus-visible {
+    outline: 2px solid #91baff;
+    outline-offset: 4px;
+  }
+
+  mjx-container[display="true"] { text-align: center; }
+
+  .blade-image-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+    margin: 2rem 0;
+  }
+
+  .blade-figure {
+    min-width: 0;
+    margin: 2rem auto;
+    text-align: center;
+
+    a { display: block; }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 0.5rem;
+    }
+    figcaption {
+      margin-top: 0.75rem;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      color: rgba($text-color, 0.8);
+    }
+  }
+
+  .blade-image-pair .blade-figure { margin: 0; width: 100%; }
+  .blade-image-pair img { max-height: 26rem; object-fit: contain; }
+
+  // The updated source photograph is already cropped around the entire rotor.
+  .blade-photo { max-width: 450px; }
+  .blade-cad { max-width: 800px; }
+
+  .blade-plot-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    border-radius: 0.5rem;
+    background: #fff;
+    img { min-width: 1000px; }
+  }
+}
+
+@media (max-width: 767px) {
+  .wind-turbine-project .blade-image-pair { grid-template-columns: minmax(0, 1fr); }
+  .wind-turbine-project .blade-derivation { padding-inline: 1rem; }
+}
